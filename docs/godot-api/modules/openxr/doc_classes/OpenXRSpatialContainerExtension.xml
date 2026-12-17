@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="OpenXRSpatialContainerExtension" inherits="OpenXRExtensionWrapper" api_type="core" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../doc/class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="get_spatial_container_bounds">
+			<return type="Vector3" />
+			<description>
+			</description>
+		</method>
+		<method name="get_spatial_container_state">
+			<return type="OpenXRSpatialContainerState" />
+			<description>
+			</description>
+		</method>
+		<method name="get_supported_bounds_modes">
+			<return type="Array" />
+			<description>
+			</description>
+		</method>
+		<method name="is_enabled" qualifiers="const">
+			<return type="bool" />
+			<description>
+			</description>
+		</method>
+		<method name="is_spatial_container_active" qualifiers="const">
+			<return type="bool" />
+			<description>
+			</description>
+		</method>
+		<method name="request_spatial_container_bounds_mode">
+			<return type="bool" />
+			<param index="0" name="bounds_mode" type="int" enum="OpenXRSpatialContainerState.BoundsMode" />
+			<description>
+			</description>
+		</method>
+		<method name="request_spatial_container_visible">
+			<return type="bool" />
+			<param index="0" name="visible" type="bool" />
+			<description>
+			</description>
+		</method>
+	</methods>
+	<signals>
+		<signal name="spatial_container_bounds_changed">
+			<param index="0" name="spatial_container_rid" type="RID" />
+			<param index="1" name="spatial_container_infinite_bounds" type="bool" />
+			<param index="2" name="spatial_container_bounds_mode" type="int" />
+			<param index="3" name="spatial_container_bounds" type="Vector3" />
+			<description>
+			</description>
+		</signal>
+		<signal name="spatial_container_bounds_mode_request_denied">
+			<param index="0" name="spatial_container_rid" type="RID" />
+			<description>
+			</description>
+		</signal>
+		<signal name="spatial_container_closed">
+			<param index="0" name="spatial_container_rid" type="RID" />
+			<description>
+			</description>
+		</signal>
+		<signal name="spatial_container_interactable_changed">
+			<param index="0" name="spatial_container_rid" type="RID" />
+			<param index="1" name="spatial_container_interactable" type="bool" />
+			<description>
+			</description>
+		</signal>
+		<signal name="spatial_container_visible_changed">
+			<param index="0" name="spatial_container_rid" type="RID" />
+			<param index="1" name="spatial_container_visible" type="bool" />
+			<description>
+			</description>
+		</signal>
+		<signal name="spatial_container_visible_request_denied">
+			<param index="0" name="spatial_container_rid" type="RID" />
+			<description>
+			</description>
+		</signal>
+	</signals>
+</class>

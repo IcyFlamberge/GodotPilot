@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="PhysicsCastMotionResult2D" inherits="RefCounted" api_type="core" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<members>
+		<member name="safe_fraction" type="float" setter="" getter="get_safe_fraction" default="1.0">
+		</member>
+		<member name="unsafe_fraction" type="float" setter="" getter="get_unsafe_fraction" default="1.0">
+		</member>
+	</members>
+</class>

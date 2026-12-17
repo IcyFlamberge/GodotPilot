@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="PhysicsCollideShapeResult3D" inherits="RefCounted" api_type="core" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="get_collision_count" qualifiers="const">
+			<return type="int" />
+			<description>
+			</description>
+		</method>
+		<method name="get_point_on_colliding_shape" qualifiers="const">
+			<return type="Vector3" />
+			<param index="0" name="collision_index" type="int" />
+			<description>
+			</description>
+		</method>
+		<method name="get_point_on_queried_shape" qualifiers="const">
+			<return type="Vector3" />
+			<param index="0" name="collision_index" type="int" />
+			<description>
+			</description>
+		</method>
+	</methods>
+	<members>
+		<member name="max_collisions" type="int" setter="set_max_collisions" getter="get_max_collisions" default="32">
+		</member>
+	</members>
+</class>

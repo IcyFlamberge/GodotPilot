@@ -1,0 +1,17 @@
+# Normalize line endings for cross-platform checkouts.
+* text=auto eol=lf
+
+*.gd text
+*.tscn text
+*.tres text
+*.godot text
+*.cfg text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.exe binary
+*.dll binary
+*.pck binary
+*.zip binary
